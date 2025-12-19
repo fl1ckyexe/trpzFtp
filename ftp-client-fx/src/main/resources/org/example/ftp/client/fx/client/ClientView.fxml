@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.ftp.client.fx.client.ClientController">
+
+    <!-- INFO -->
+    <top>
+        <VBox spacing="5" style="-fx-padding:10;">
+            <Label fx:id="userLabel"/>
+            <Label fx:id="serverLabel"/>
+            <Label fx:id="pathLabel"/>
+        </VBox>
+    </top>
+
+    <!-- CENTER -->
+    <center>
+        <HBox spacing="10" style="-fx-padding:10;">
+
+            <!-- FTP FILES -->
+            <VBox prefWidth="300">
+                <Label text="FTP Files"/>
+                <TableView fx:id="table">
+                    <columns>
+                        <TableColumn fx:id="nameCol" text="Name"/>
+                        <TableColumn fx:id="typeCol" text="Type"/>
+                    </columns>
+                </TableView>
+            </VBox>
+
+            <!-- LOCAL FILES (later) -->
+            <VBox prefWidth="200">
+                <Label text="Local Files"/>
+                <Label text="(later)"/>
+            </VBox>
+
+            <!-- SERVER LOGS -->
+            <VBox prefWidth="300">
+                <Label text="Server Logs"/>
+                <TextArea fx:id="logArea"
+                          editable="false"
+                          wrapText="true"/>
+            </VBox>
+
+        </HBox>
+    </center>
+
+    <!-- BUTTONS -->
+    <bottom>
+        <HBox spacing="10" alignment="CENTER"
+              style="-fx-padding:10;">
+            <Button text="Up" onAction="#onUp"/>
+            <Button text="Upload"/>
+            <Button text="Download"/>
+            <Button text="Delete"/>
+            <Button text="Refresh Logs" onAction="#onRefreshLogs"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>
+

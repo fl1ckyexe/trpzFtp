@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.ftp.client.fx.login.LoginController">
+
+<Label text="FTP Login" style="-fx-font-size: 18"/>
+
+    <TextField fx:id="loginField" promptText="Username"/>
+    <PasswordField fx:id="passwordField" promptText="Password"/>
+
+    <Button text="Login" onAction="#onLogin"/>
+
+    <Label fx:id="errorLabel" textFill="red"/>
+
+</VBox>
